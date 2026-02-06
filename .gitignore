@@ -1,0 +1,73 @@
+# ==========================
+# PRIVACY & SECURITY
+# ==========================
+# PCAP files contain network data - don't upload
+captures/*.pcap
+*.pcap
+
+# Video recordings (too large + privacy)
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Personal documents
+*personal*
+*private*
+*.docx
+*.pptx
+
+# ==========================
+# PYTHON
+# ==========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# ==========================
+# BACKUPS & OLD FILES
+# ==========================
+*_backup.py
+*_old.py
+*_no_ml.py
+*_rules_only.py
+*.bak
+*.tmp
+
+# ==========================
+# OS FILES
+# ==========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ==========================
+# DNSCAT2 (optional - already on GitHub)
+# ==========================
+# dnscat2/
+
+# ==========================
+# IDE
+# ==========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ==========================
+# LOGS
+# ==========================
+*.log
+detection_output.txt

@@ -1,0 +1,6 @@
+query,subdomain,subdomain_length,total_length,entropy,num_dots,has_numbers,uppercase_ratio,label,timestamp,query_frequency,is_suspicious
+yrbahd.tunnel.test,yrbahd,6,18,2.584962500721156,2,0,0.0,Iodine,1762308334.329945,0.061074934124230866,False
+vaaaakaqa2q.tunnel.test,vaaaakaqa2q,11,23,1.867633890971212,2,1,0.0,Iodine,1762308334.330887,0.061074934124230866,False
+laa1co4nufkclhsyto0jb1asdqkiabzi.tunnel.test,laa1co4nufkclhsyto0jb1asdqkiabzi,32,44,4.25,2,1,0.0,Iodine,1762308334.331776,0.061074934124230866,True
+iaahg.tunnel.test,iaahg,5,17,1.9219280948873623,2,0,0.0,Iodine,1762308334.338763,0.061074934124230866,False
+connectivity-check.ubuntu.com,connectivity-check,18,29,3.2810361125534233,2,0,0.0,Iodine,1762308416.196591,0.061074934124230866,False
