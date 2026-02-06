@@ -71,3 +71,4 @@ Thumbs.db
 # ==========================
 *.log
 detection_output.txt
+dnscat2/
